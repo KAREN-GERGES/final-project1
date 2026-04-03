@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required> <!-- إصلاح id -->
+        <input type="text" id="subject" placeholder="Message Subject" required>
+        <textarea id="message" placeholder="Write your message here..." rows="5" required></textarea> <!-- إصلاح id -->
+        <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+    <p id="allinput"></p>
+    <script src="./js/main.js"></script>
+</body>
+</html>
